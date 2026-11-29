@@ -1,21 +1,21 @@
 [
   {
-    "url": "https://jobs-cee.pwc.com/ce/en/job/750636WD",
-    "title": "Junior Internal Audit",
-    "company": "HANDRA PWC S.R.L.",
+    "url": "https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5514/",
+    "title": "digital marketing intern",
+    "company": "RANDSTAD ROMANIA SRL",
     "location": [
-      "Bucuresti",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-17T13:45:36Z",
-    "status": "tested",
+    "date": "2026-11-28T22:35:52.194Z",
+    "status": "scraped",
     "tags": [
-      "audit intern",
-      "conformitate"
+      "marketing digital",
+      "SEO"
     ],
-    "matchPercentage": 95,
-    "reason": "Rol junior în audit intern și risk assurance la PwC, exact în domeniul și la nivelul potrivit."
+    "matchPercentage": 92,
+    "reason": "Internship în marketing digital, perfect aliniat cu competențele de promovare online și conținut."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
@@ -26,296 +26,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-27T16:05:55.148Z",
+    "date": "2026-11-28T22:35:52.194Z",
     "status": "scraped",
     "tags": [
-      "contabilitate generală",
-      "registre contabile"
+      "contabilitate",
+      "fiscalitate"
     ],
-    "matchPercentage": 92,
-    "reason": "Rol de junior contabil în echipă financiară, adresat explicit unei persoane la început de drum, cu aplicare directă a cunoștințelor de contabilitate."
+    "matchPercentage": 90,
+    "reason": "Poziție de junior contabil/economist pentru începători, cu folosire directă a cunoștințelor de contabilitate și fiscalitate."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
-    "title": "Junior Managers Program | Controlling Area Timisoara",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.9to5.ro/loc-de-munca/specialist-marketing-15/",
+    "title": "Specialist Marketing",
+    "company": "EUROMEDIA VISION S.R.L.",
     "location": [
-      "Timișoara",
+      "Baia Mare",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
+    "date": "2026-11-29T12:49:25Z",
     "status": "scraped",
     "tags": [
-      "Control gestiune",
-      "Analiză financiară"
-    ],
-    "matchPercentage": 90,
-    "reason": "Program de tip graduate în controlling financiar folosește analiza performanței, KPI și bugetarea la nivel entry-level."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155728469-working-student-controlling-area",
-    "title": "Working Student - Controlling area",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
-    "status": "scraped",
-    "tags": [
-      "Control gestiune",
-      "Bugetare"
-    ],
-    "matchPercentage": 90,
-    "reason": "Rol de working student în controlling, cu implicare directă în planificare P&L, bugetare și raportări lunare."
-  },
-  {
-    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Paris-France/Stage-de-fin-d-tudes---Charg-e--d-tudes-marketing_JR0775",
-    "title": "Stage de fin d&#039;études – Chargé(e) d’études marketing",
-    "company": "YOUGOV CP ROMANIA S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:13:31.413Z",
-    "status": "scraped",
-    "tags": [
-      "cercetare piață",
-      "analiză date"
-    ],
-    "matchPercentage": 90,
-    "reason": "Stagiul de finalizare a studiilor implică chestionare, analiză de date și rapoarte de studii de piață, exact competențele absolventului FSEGA."
-  },
-  {
-    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
-    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
-    "company": "YARDI CALL CENTER SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T15:57:29.029Z",
-    "status": "scraped",
-    "tags": [
-      "Analiză date",
-      "Marketing digital"
+      "marketing",
+      "branding"
     ],
     "matchPercentage": 85,
-    "reason": "Rol de Marketing Analyst II, nivel mid, cu sarcini directe de analiză de date, performanță și marketing digital."
+    "reason": "Specialist marketing cu experiență sub 3 ani, domeniu direct relevant și nivel acceptat."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158677440-business-analyst-in-controlling-area",
-    "title": "Business Analyst in Controlling Area",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.bestjobs.eu/loc-de-munca/contabil-junior-1446",
+    "title": "Contabil junior",
+    "company": "AGRI MONDO SRL",
     "location": [
-      "România"
+      "Tulcea",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
+    "date": "2026-11-29T07:44:49Z",
     "status": "scraped",
     "tags": [
-      "Analiză financiară",
-      "Control gestiune"
+      "contabilitate",
+      "administrarea personalului"
     ],
-    "matchPercentage": 82,
-    "reason": "Rol de analist în controlling cu monitorizarea performanței financiare a uzinei și consiliere financiar-comercială, la nivel mid."
-  },
-  {
-    "url": "https://theaccessgroup.wd103.myworkdayjobs.com/en-US/Access_Group_External_Careers/job/Romania-Remote/Digital-Marketing-Paid-Media-Specialist_JR005254",
-    "title": "Digital Marketing Paid Media Specialist",
-    "company": "HIGH ACCESS GROUP SRL",
-    "location": [
-      "Vrancea",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T11:49:06Z",
-    "status": "tested",
-    "tags": [
-      "Marketing digital",
-      "Analiză date"
-    ],
-    "matchPercentage": 82,
-    "reason": "Poziție de specialist fără cerințe de senioriat, cu campanii paid media și decizii bazate pe date măsurabile."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164009949-working-student-in-sales-planning",
-    "title": "Working Student in Sales Planning",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
-    "status": "scraped",
-    "tags": [
-      "bugetare",
-      "forecast"
-    ],
-    "matchPercentage": 82,
-    "reason": "Poziție de working student în sales planning, cu activități de analiză, planificare și forecast relevante pentru controlling și business analytics."
-  },
-  {
-    "url": "https://devjob.ro/jobs/ITalent-Hub-SRL-Specialist-Implementare-ERP",
-    "title": "Specialist Implementare ERP",
-    "company": "ITALENT HUB S.R.L.",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T11:48:31Z",
-    "status": "tested",
-    "tags": [
-      "ERP",
-      "analiza datelor"
-    ],
-    "matchPercentage": 80,
-    "reason": "Specialist implementare ERP la nivel entry, cu SQL, folosește direct competențele de sisteme ERP și analiză de date."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160543114-sap-o2c-functional-consultant",
-    "title": "SAP O2C Functional Consultant",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
-    "status": "scraped",
-    "tags": [
-      "ERP",
-      "contabilitate"
-    ],
-    "matchPercentage": 80,
-    "reason": "Consultant SAP O2C pe procese financiare, fără titlu senior, utilizează ERP și contabilitate."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157150270-working-student-product-controlling",
-    "title": "Working Student Product Controlling",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
-    "status": "scraped",
-    "tags": [
-      "Raportare",
-      "Analiză date"
-    ],
-    "matchPercentage": 75,
-    "reason": "Activitatea de student în echipa de controlling implică raportări lunare și analiză de date, nivel și domeniu potrivite."
-  },
-  {
-    "url": "https://totalsoft.applytojob.com/apply/R4Isw0xT2m/ERP-Business-Consultant-Production-Manufacturing-Retail",
-    "title": "ERP Business Consultant – Production/ Manufacturing/ Retail",
-    "company": "TOTAL SOFT SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T09:52:15Z",
-    "status": "tested",
-    "tags": [
-      "ERP",
-      "management"
-    ],
-    "matchPercentage": 75,
-    "reason": "Consultant ERP pentru procese de business, fără cerințe senior, potrivit pentru nivel junior/mid."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160198265-sap-p2s-rollout-consultant",
-    "title": "SAP P2S rollout consultant",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:26:58.831Z",
-    "status": "scraped",
-    "tags": [
-      "ERP",
-      "automatizare procese"
-    ],
-    "matchPercentage": 75,
-    "reason": "Consultant SAP P2S rollout pe procese de business, nivel consultant fără senior, compatibil cu competențele ERP."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5514/",
-    "title": "digital marketing intern",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T16:05:55.148Z",
-    "status": "scraped",
-    "tags": [
-      "marketing digital"
-    ],
-    "matchPercentage": 72,
-    "reason": "Internatul de digital marketing corespunde competenței de marketing digital, deși descrierea nu detaliază sarcinile concrete."
-  },
-  {
-    "url": "https://yardiromania.breezy.hr/p/81a70a584a6901-seo-engineer-ii-wework",
-    "title": "SEO Engineer II (WeWork)",
-    "company": "YARDI CALL CENTER SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-27T15:57:29.030Z",
-    "status": "scraped",
-    "tags": [
-      "SEO",
-      "analiză date"
-    ],
-    "matchPercentage": 72,
-    "reason": "Specialist SEO în departamentul de marketing, cu analiză de date și optimizare de conținut, la un nivel apropiat de mid."
-  },
-  {
-    "url": "https://devjob.ro/jobs/Pipe-Services-SRL-Growth-Specialist-For-a-Small-SAAS-Company-SEO-Content-Marketing-Paid-Ads",
-    "title": "Growth Specialist For a Small SAAS Company (SEO, Content Marketing, Paid Ads)",
-    "company": "PIPE SERVICES SRL",
-    "location": [
-      "Roman",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T14:29:47Z",
-    "status": "tested",
-    "tags": [
-      "SEO",
-      "marketing digital"
-    ],
-    "matchPercentage": 70,
-    "reason": "Rol de growth specialist cu SEO și content marketing, competențe directe din planul de învățământ, fără cerințe de senioritate."
-  },
-  {
-    "url": "https://www.bestjobs.eu/loc-de-munca/operator-facturare-bolintin-deal-5",
-    "title": "Operator Facturare - Bolintin Deal",
-    "company": "GEBRUDER WEISS SRL",
-    "location": [
-      "Bolintin-Deal",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T10:05:11Z",
-    "status": "tested",
-    "tags": [
-      "fiscalitate",
-      "contabilitate"
-    ],
-    "matchPercentage": 65,
-    "reason": "Operare în facturare la nivel de intrare, domeniu parțial relevant pentru contabilitate și fiscalitate, dar fără analiză financiară."
+    "matchPercentage": 78,
+    "reason": "Rol junior care combină contabilitatea cu administrarea documentelor de personal, competențe din planul de învățământ, deși responsabilitățile sunt mai degrabă de HR administrativ."
   }
 ]
