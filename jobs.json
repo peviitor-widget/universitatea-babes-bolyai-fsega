@@ -1,74 +1,476 @@
 [
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5514/",
-    "title": "digital marketing intern",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://furnicaziliera.ro/locuri-de-munca/contabil-junior-fabrica-ramnicu-sarat-472",
+    "title": "CONTABIL JUNIOR fabrica Ramnicu Sarat",
+    "company": "FURNICA ZILIERA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.554Z",
+    "status": "scraped",
+    "tags": [
+      "Contabilitate",
+      "Fiscalitate"
+    ],
+    "matchPercentage": 96,
+    "reason": "Sarcinile vizează contabilitatea, registrele contabile, legislația financiar-fiscală și situațiile financiare, la nivel de junior."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/junior-tax-consultant",
+    "title": "Junior Tax Consultant",
+    "company": "ACCACE OUTSOURCING SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.913Z",
+    "status": "scraped",
+    "tags": [
+      "Fiscalitate",
+      "Taxare"
+    ],
+    "matchPercentage": 95,
+    "reason": "Rol de junior în fiscalitate pentru studenți și proaspăt absolvenți, cu aplicare directă a cunoștințelor de taxare."
+  },
+  {
+    "url": "https://www.webdesk.ro/cariere/junior-seo-specialist",
+    "title": "Job Junior SEO Specialist",
+    "company": "WEBDESK AGENCY S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.551Z",
+    "status": "scraped",
+    "tags": [
+      "SEO",
+      "marketing digital"
+    ],
+    "matchPercentage": 92,
+    "reason": "Post de Junior SEO Specialist cu învățare la locul de muncă, exact pe competența de SEO."
+  },
+  {
+    "url": "https://www.clickbrainiacs.ro/cariere/junior-seo",
+    "title": "Junior SEO",
+    "company": "CLICKBRAINIACS MARKETING SOLUTIONS SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-28T22:35:52.194Z",
+    "date": "2026-11-29T21:16:40.541Z",
     "status": "scraped",
     "tags": [
-      "marketing digital",
-      "SEO"
+      "SEO",
+      "marketing digital"
     ],
-    "matchPercentage": 92,
-    "reason": "Internship în marketing digital, perfect aliniat cu competențele de promovare online și conținut."
+    "matchPercentage": 90,
+    "reason": "Poziție explicit Junior/Specialist SEO, potrivită pentru un absolvent la început de carieră."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/",
-    "title": "junior contabil - otopeni",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
+    "company": "CARMISTIN AGRI S.R.L.",
     "location": [
-      "Otopeni",
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "analiza datelor",
+      "audit intern"
+    ],
+    "matchPercentage": 88,
+    "reason": "Curățarea și validarea datelor ESG, raportarea și suportul pentru audituri interne corespund analizei datelor și conformității, fără cerință de senioritate."
+  },
+  {
+    "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
+    "title": "Contabil junior — birou Oradea",
+    "company": "GAMINVEST ACADEMY S.R.L.",
+    "location": [
+      "Oradea",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-28T22:35:52.194Z",
+    "date": "2026-11-29T21:16:40.555Z",
     "status": "scraped",
     "tags": [
-      "contabilitate",
-      "fiscalitate"
+      "Contabilitate",
+      "Registre contabile"
     ],
-    "matchPercentage": 90,
-    "reason": "Poziție de junior contabil/economist pentru începători, cu folosire directă a cunoștințelor de contabilitate și fiscalitate."
+    "matchPercentage": 88,
+    "reason": "Poziție de contabil junior într-o firmă de contabilitate, potrivită pentru un proaspăt absolvent."
   },
   {
-    "url": "https://www.9to5.ro/loc-de-munca/specialist-marketing-15/",
-    "title": "Specialist Marketing",
-    "company": "EUROMEDIA VISION S.R.L.",
+    "url": "https://cariere.carmistin.ro/jobs/analist-pret-de-revenire-costuri-bucuresti",
+    "title": "Analist Preț Revenire / Costuri",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "bugetare",
+      "analiză financiară"
+    ],
+    "matchPercentage": 85,
+    "reason": "Calculul prețului de revenire, analiza abaterilor bugetare și raportarea costurilor folosesc direct controlul de gestiune și analiza financiară, la nivel entry-level."
+  },
+  {
+    "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
+    "title": "Statistician, Data Scientist",
+    "company": "MERCURY RESEARCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.092Z",
+    "status": "scraped",
+    "tags": [
+      "statistică",
+      "analiza datelor"
+    ],
+    "matchPercentage": 85,
+    "reason": "Statistica, data science și marketingul sunt exact domeniile declarate, iar rolul nu impune experiență senior."
+  },
+  {
+    "url": "https://www.clickbrainiacs.ro/cariere/specialist-seo",
+    "title": "Specialist SEO",
+    "company": "CLICKBRAINIACS MARKETING SOLUTIONS SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.541Z",
+    "status": "scraped",
+    "tags": [
+      "SEO",
+      "marketing digital"
+    ],
+    "matchPercentage": 85,
+    "reason": "Specialist SEO în agenție, fără cerințe de experiență îndelungată, domeniu direct relevant."
+  },
+  {
+    "url": "https://www.fiveplus.ro/companie/cariere/specialist-seo",
+    "title": "Specialist SEO",
+    "company": "FIVEPLUS SOLUTIONS SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.580Z",
+    "status": "scraped",
+    "tags": [
+      "SEO",
+      "marketing digital"
+    ],
+    "matchPercentage": 85,
+    "reason": "Post SEO pentru candidați cu studii superioare și spirit analitic, fără experiență cerută."
+  },
+  {
+    "url": "https://www.fiveplus.ro/en/company/careers/seo-specialist",
+    "title": "SEO Specialist",
+    "company": "FIVEPLUS SOLUTIONS SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.580Z",
+    "status": "scraped",
+    "tags": [
+      "SEO",
+      "marketing digital"
+    ],
+    "matchPercentage": 85,
+    "reason": "Versiunea în engleză a postului de SEO Specialist pentru absolvenți cu gândire analitică."
+  },
+  {
+    "url": "https://mercury.ro/career/full-empoyment/market-research-executive",
+    "title": "Market Research Executive",
+    "company": "MERCURY RESEARCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.092Z",
+    "status": "scraped",
+    "tags": [
+      "cercetare",
+      "branding"
+    ],
+    "matchPercentage": 82,
+    "reason": "Cercetarea de piață (satisfacție, brand, conjoint) folosește direct competențele de marketing și analiză, la nivel entry/mid."
+  },
+  {
+    "url": "https://limitless.ro/cariere/specialist-seo",
+    "title": "Specialist SEO",
+    "company": "LIMITLESS PPC AGENCY S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.527Z",
+    "status": "scraped",
+    "tags": [
+      "SEO",
+      "marketing digital"
+    ],
+    "matchPercentage": 82,
+    "reason": "Specialist SEO cu suport și resurse de învățare din partea echipei, nivel entry-level."
+  },
+  {
+    "url": "https://www.clickbrainiacs.ro/cariere/specialist-ppc",
+    "title": "Specialist PPC",
+    "company": "CLICKBRAINIACS MARKETING SOLUTIONS SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.541Z",
+    "status": "scraped",
+    "tags": [
+      "marketing digital",
+      "cercetare piață"
+    ],
+    "matchPercentage": 82,
+    "reason": "Campaniile Google Ads folosesc direct competențele de marketing digital, iar titlul nu impune un nivel senior sau vechime îndelungată."
+  },
+  {
+    "url": "https://pluriva.com/job/consultant-implementare-pluriva-erp",
+    "title": "Consultant Implementare Pluriva ERP",
+    "company": "PLURIVA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.562Z",
+    "status": "scraped",
+    "tags": [
+      "Sisteme ERP",
+      "Administrare proiecte"
+    ],
+    "matchPercentage": 82,
+    "reason": "Implementarea unui ERP implică direct procese economice, documente și sisteme ERP, iar nivelul pare potrivit."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-bucuresti",
+    "title": "HR Admin Assistant în București (full-time)",
+    "company": "ACCACE OUTSOURCING SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.913Z",
+    "status": "scraped",
+    "tags": [
+      "Resurse umane",
+      "Administrare personal"
+    ],
+    "matchPercentage": 82,
+    "reason": "Rol entry-level de administrare HR care implică gestionarea documentelor de angajare, competență din planul de învățământ."
+  },
+  {
+    "url": "https://digitaltrip.ro/posturi-disponibile/ppc-specialist",
+    "title": "Digital Trip caută PPC Specialist",
+    "company": "DIGITAL TRIP S.R.L.",
     "location": [
       "Baia Mare",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T12:49:25Z",
+    "date": "2026-11-29T21:16:40.543Z",
     "status": "scraped",
     "tags": [
-      "marketing",
-      "branding"
+      "marketing digital"
     ],
-    "matchPercentage": 85,
-    "reason": "Specialist marketing cu experiență sub 3 ani, domeniu direct relevant și nivel acceptat."
+    "matchPercentage": 80,
+    "reason": "Optimizare de campanii Google și Facebook Ads într-o agenție de marketing digital, fără cerințe de senioritate."
   },
   {
-    "url": "https://www.bestjobs.eu/loc-de-munca/contabil-junior-1446",
-    "title": "Contabil junior",
-    "company": "AGRI MONDO SRL",
+    "url": "https://citysquare.ro/locuri-de-munca/inspector-resurse-umane?sf_paged=2",
+    "title": "Inspector Resurse Umane",
+    "company": "CITY SQUARE SAFETY MANAGEMENT SRL",
     "location": [
-      "Tulcea",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T07:44:49Z",
+    "date": "2026-11-29T21:16:40.557Z",
+    "status": "scraped",
+    "tags": [
+      "resurse umane",
+      "administrare personal"
+    ],
+    "matchPercentage": 80,
+    "reason": "Inspectorul de resurse umane gestionează contracte de muncă, dosare de personal și raportări către instituții, folosind direct competențele de HR și administrare a personalului."
+  },
+  {
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/Reprezentant-Resurse-Umane-cu-limba-german_R00364389",
+    "title": "Reprezentant Resurse Umane cu limba germană",
+    "company": "BESTJOBS RECRUTARE SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.112Z",
+    "status": "scraped",
+    "tags": [
+      "Resurse umane",
+      "Administrare personal"
+    ],
+    "matchPercentage": 78,
+    "reason": "Rolul de administrare HR implică direct procese de personal și documente, fiind potrivit pentru un profil de resurse umane."
+  },
+  {
+    "url": "https://www.sostenia.ro/jobs/consultant-delivery-131",
+    "title": "Consultant Delivery &amp; Controlling",
+    "company": "SOSTENIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.921Z",
+    "status": "scraped",
+    "tags": [
+      "bugetare",
+      "administrarea proiectelor"
+    ],
+    "matchPercentage": 75,
+    "reason": "Monitorizarea bugetelor, analiza costurilor, ERP-ul și administrarea proiectelor se regăsesc în competențe, iar rolul de consultant nu impune senioritate."
+  },
+  {
+    "url": "https://mobelhaus.ro/ro/cariere/social-media-executive",
+    "title": "Social Media Executive",
+    "company": "M&amp;V MOBELHAUS SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.542Z",
+    "status": "scraped",
+    "tags": [
+      "marketing digital",
+      "comunicare marketing"
+    ],
+    "matchPercentage": 75,
+    "reason": "Titlul de Social Media Executive corespunde comunicării de marketing și marketingului digital, fără cerințe de senioritate, deși descrierea e în mare parte generică."
+  },
+  {
+    "url": "https://mobelhaus.ro/cariere/social-media-executive",
+    "title": "Social Media Executive",
+    "company": "M&amp;V MOBELHAUS SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.542Z",
+    "status": "scraped",
+    "tags": [
+      "marketing digital",
+      "comunicare marketing"
+    ],
+    "matchPercentage": 75,
+    "reason": "Titlul de Social Media Executive corespunde comunicării de marketing și marketingului digital, fără cerințe de senioritate, deși descrierea e în mare parte generică."
+  },
+  {
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/Ofi-er-colectare-crean-e-cu-limba-francez_R00364397",
+    "title": "Ofițer colectare creanțe cu limba franceză",
+    "company": "BESTJOBS RECRUTARE SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.112Z",
+    "status": "scraped",
+    "tags": [
+      "Contabilitate",
+      "Finanțe corporative"
+    ],
+    "matchPercentage": 75,
+    "reason": "Colectarea creanțelor și reconcilierea conturilor sunt relevante pentru finanțe și contabilitate, la nivel accesibil."
+  },
+  {
+    "url": "https://www.accace.ro/cariere/de-la-student-la-specialist-accace",
+    "title": "De la student la specialist Accace",
+    "company": "ACCACE OUTSOURCING SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.912Z",
+    "status": "scraped",
+    "tags": [
+      "Contabilitate",
+      "Fiscalitate"
+    ],
+    "matchPercentage": 75,
+    "reason": "Program pentru studenți la o companie de outsourcing contabil și fiscal, cu domeniu și nivel potrivite."
+  },
+  {
+    "url": "https://srk.ro/cariere/consultat-software-economic-cluj-napoca",
+    "title": "Consultat Software Economic – Cluj Napoca",
+    "company": "SRK SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.596Z",
     "status": "scraped",
     "tags": [
       "contabilitate",
-      "administrarea personalului"
+      "sisteme ERP"
     ],
-    "matchPercentage": 78,
-    "reason": "Rol junior care combină contabilitatea cu administrarea documentelor de personal, competențe din planul de învățământ, deși responsabilitățile sunt mai degrabă de HR administrativ."
+    "matchPercentage": 72,
+    "reason": "Implementarea sistemelor integrate de contabilitate și gestiune folosește direct cunoștințele contabile și de ERP, iar experiența cerută nu este cuantificată ca senior."
+  },
+  {
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/Ofi-er-colectare-crean-e-cu-limba-italian_R00364402",
+    "title": "Ofițer colectare creanțe cu limba italiană",
+    "company": "BESTJOBS RECRUTARE SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.112Z",
+    "status": "scraped",
+    "tags": [
+      "Contabilitate",
+      "Analiză financiară"
+    ],
+    "matchPercentage": 72,
+    "reason": "Activitățile de colectare creanțe și reconciliere conturi se potrivesc parțial cu profilul financiar-contabil."
+  },
+  {
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cluj-Napoca/Data-Management---Integration-Specialist---Manufacturing_R00365797",
+    "title": "Data Management &amp; Integration Specialist – Manufacturing",
+    "company": "BESTJOBS RECRUTARE SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.112Z",
+    "status": "scraped",
+    "tags": [
+      "analiză date",
+      "automatizare procese"
+    ],
+    "matchPercentage": 65,
+    "reason": "Postul implică analiză de date, automatizare a proceselor și integrări ERP, iar 2+ ani experiență corespunde nivelului mid, deși componenta de arhitectură IT e doar parțial acoperită."
   }
 ]
