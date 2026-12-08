@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:12:52.165Z",
+    "date": "2026-12-07T18:23:45.182Z",
     "status": "scraped",
     "tags": [
       "contabilitate",
-      "fiscalitate"
+      "raportare financiară"
     ],
     "matchPercentage": 95,
-    "reason": "Poziție de contabil junior potrivită nivelului entry-level, cu sarcini direct aliniate contabilității."
+    "reason": "Rol de junior contabil, potrivit direct pentru contabilitate și raportare la nivel entry-level."
   },
   {
     "url": "https://gaminvest.ro/ro/cariere/contabil-junior-birou-oradea-2",
@@ -26,14 +26,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:05:04.064Z",
+    "date": "2026-12-07T18:13:59.635Z",
     "status": "scraped",
     "tags": [
       "contabilitate",
       "fiscalitate"
     ],
     "matchPercentage": 95,
-    "reason": "Poziție de contabil junior la birou, direct potrivită pentru studii economice și competențe de contabilitate."
+    "reason": "Post de contabil junior în birou de contabilitate, potrivit direct competențelor și nivelului."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165697940-working-student-financial-controlling",
+    "title": "Working student- Financial Controlling",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "controlling",
+      "raportare financiară"
+    ],
+    "matchPercentage": 95,
+    "reason": "Poziție de working student în financial controlling, ideală pentru nivel internship și domeniu financiar."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155728469-working-student-controlling-area",
+    "title": "Working Student - Controlling area",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "controlling",
+      "raportare financiară"
+    ],
+    "matchPercentage": 92,
+    "reason": "Working student în controlling, aliniat direct cu raportare, analiză și suport pentru procese financiare."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
@@ -44,14 +79,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
       "controlling",
-      "raportare financiară"
+      "analiză financiară"
     ],
-    "matchPercentage": 93,
-    "reason": "Program junior în controlling, potrivit nivelului de intrare și competențelor de control financiar/KPI."
+    "matchPercentage": 90,
+    "reason": "Program junior în controlling, potrivit pentru intrare în carieră în zona financiar-controlling."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663049-working-student-production-controlling",
@@ -61,14 +96,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
       "controlling",
-      "analiză financiară"
+      "raportare financiară"
     ],
     "matchPercentage": 90,
-    "reason": "Poziție de working student în controlling de producție, potrivită pentru studenți și relevantă pentru controlling."
+    "reason": "Working student în production controlling, potrivit pentru studenți în zona de controlling și raportare."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157150270-working-student-product-controlling",
@@ -78,173 +113,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
       "controlling",
       "raportare financiară"
     ],
     "matchPercentage": 90,
-    "reason": "Poziție de working student în product controlling, potrivită nivelului de student și domeniului de controlling."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155728469-working-student-controlling-area",
-    "title": "Working Student - Controlling area",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
-    "status": "scraped",
-    "tags": [
-      "controlling",
-      "raportare financiară"
-    ],
-    "matchPercentage": 90,
-    "reason": "Poziție de working student în aria de controlling, cu activități relevante de raportare și analiză financiară."
-  },
-  {
-    "url": "https://jobs.ropardo.ro/job/junior-bi-developer-transforming-data-into-business-insights-open-for-students/",
-    "title": "Junior BI Developer: Transforming Data into Business Insights - open for students",
-    "company": "ROPARDO SRL",
-    "location": [
-      "Sibiu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T14:49:19.505Z",
-    "status": "scraped",
-    "tags": [
-      "business analytics",
-      "analiza datelor"
-    ],
-    "matchPercentage": 90,
-    "reason": "Poziție junior deschisă studenților în BI, potrivită direct pentru analiză de date și business analytics."
-  },
-  {
-    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
-    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
-    "company": "YARDI CALL CENTER SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:01:17.224Z",
-    "status": "scraped",
-    "tags": [
-      "business analytics",
-      "marketing digital"
-    ],
-    "matchPercentage": 84,
-    "reason": "Rol de analist marketing digital și performanță, aliniat direct cu analytics și marketing; nivelul II este compatibil mid."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158677440-business-analyst-in-controlling-area",
-    "title": "Business Analyst in Controlling Area",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
-    "status": "scraped",
-    "tags": [
-      "controlling",
-      "business analytics"
-    ],
-    "matchPercentage": 82,
-    "reason": "Rol de business analyst în controlling, aliniat analizei financiare și suportului decizional, fără indicatori clari de senioritate."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163694600-controller-in-customer-team",
-    "title": "Controller in Customer Team",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
-    "status": "scraped",
-    "tags": [
-      "control de gestiune",
-      "analiză financiară"
-    ],
-    "matchPercentage": 75,
-    "reason": "Controller în controlling de vânzări și pricing, folosește direct competențe de control de gestiune și analiză financiară."
-  },
-  {
-    "url": "https://multijobs.ro/job/controller-financiar-analitic-pentru-rapoarte-de-productie/3226",
-    "title": "Controller financiar analitic pentru rapoarte de producție",
-    "company": "ARTIFEX SRL",
-    "location": [
-      "Focșani",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:00:18Z",
-    "status": "scraped",
-    "tags": [
-      "controlling",
-      "analiză financiară"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rol de controlling financiar analitic relevant pentru analiză financiară, dar nivelul de experiență nu este clar specificat."
-  },
-  {
-    "url": "https://yardiromania.breezy.hr/p/81a70a584a6901-seo-engineer-ii-wework",
-    "title": "SEO Engineer II (WeWork)",
-    "company": "YARDI CALL CENTER SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:01:17.224Z",
-    "status": "scraped",
-    "tags": [
-      "SEO",
-      "marketing digital"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rol SEO mid-level cu focus pe strategie și performanță digitală, relevant pentru marketing digital/SEO, deși are și componente tehnice."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164990489-corporate-communication-and-pr-specialist",
-    "title": "Corporate Communication and PR Specialist",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
-    "status": "scraped",
-    "tags": [
-      "comunicare marketing",
-      "branding"
-    ],
-    "matchPercentage": 68,
-    "reason": "Rol de comunicare corporativă și PR, parțial aliniat cu comunicarea de marketing; nivelul de specialist pare accesibil."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149617139-working-student-digitalization-team",
-    "title": "Working Student - Digitalization Team",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.525Z",
-    "status": "scraped",
-    "tags": [
-      "analiza datelor",
-      "raportare"
-    ],
-    "matchPercentage": 68,
-    "reason": "Rol de student cu analiză de date, SQL și rapoarte/dashboards; potrivire parțială în context industrial."
+    "reason": "Working student în product controlling, potrivit pentru studenți cu interes în controlling și raportare."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164009949-working-student-in-sales-planning",
@@ -255,13 +131,192 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "analiza datelor",
+      "controlling",
       "forecast"
     ],
+    "matchPercentage": 88,
+    "reason": "Poziție de working student în sales planning/controlling, potrivită pentru student, cu activități de analiză, forecast și raportare."
+  },
+  {
+    "url": "https://multijobs.ro/job/controller-financiar-analitic-pentru-rapoarte-de-productie/3226",
+    "title": "Controller financiar analitic pentru rapoarte de producție",
+    "company": "ARTIFEX SRL",
+    "location": [
+      "Focșani",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:06:20Z",
+    "status": "scraped",
+    "tags": [
+      "controlling",
+      "analiză financiară"
+    ],
+    "matchPercentage": 85,
+    "reason": "Controller financiar analitic pentru rapoarte de producție, potrivit pentru controlling și analiză financiară."
+  },
+  {
+    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
+    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
+    "company": "YARDI CALL CENTER SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:07:28.848Z",
+    "status": "scraped",
+    "tags": [
+      "business analytics",
+      "marketing digital"
+    ],
+    "matchPercentage": 84,
+    "reason": "Analiză de marketing digital și performanță se potrivește direct cu analytics și marketing; nivel mid (II)."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158677440-business-analyst-in-controlling-area",
+    "title": "Business Analyst in Controlling Area",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "controlling",
+      "analiză financiară"
+    ],
+    "matchPercentage": 82,
+    "reason": "Business analyst în controlling folosește analiză financiară și suport decizional, potrivit nivelului junior/mid."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant-BO_REQ0926_0037460",
+    "title": "Associate Business Consultant BO",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T19:02:28.194Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "finanțe"
+    ],
+    "matchPercentage": 78,
+    "reason": "Rol associate pentru absolvenți recenți în consultanță back office, cu procese de decontare, contabilitate și operațiuni bancare."
+  },
+  {
+    "url": "https://yardiromania.breezy.hr/p/81a70a584a6901-seo-engineer-ii-wework",
+    "title": "SEO Engineer II (WeWork)",
+    "company": "YARDI CALL CENTER SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:07:28.848Z",
+    "status": "scraped",
+    "tags": [
+      "SEO",
+      "marketing digital"
+    ],
+    "matchPercentage": 76,
+    "reason": "Rol de SEO în marketing digital, potrivit competențelor FSEGA; nivel mid (II) acceptabil."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Payroll-Analyst_REQ0826_0037392",
+    "title": "Payroll Analyst",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T19:02:28.194Z",
+    "status": "scraped",
+    "tags": [
+      "salarizare",
+      "fiscalitate"
+    ],
+    "matchPercentage": 76,
+    "reason": "Analist payroll cu activități de salarizare, conformitate și coordonare plăți; potrivit pentru HR/contabilitate."
+  },
+  {
+    "url": "https://yardiromania.breezy.hr/p/35a09dc6b2e001-ppc-specialist-ii-paid-advertising-b2b",
+    "title": "PPC Specialist II – Paid Advertising (B2B)",
+    "company": "YARDI CALL CENTER SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:07:28.848Z",
+    "status": "scraped",
+    "tags": [
+      "marketing digital",
+      "analiză date"
+    ],
+    "matchPercentage": 72,
+    "reason": "PPC și advertising digital se potrivesc cu marketingul digital; cere 3+ ani experiență, la limita nivelului acceptat."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Business-Consultant--FO-Kondor_REQ0926_0037461",
+    "title": "Associate Business Consultant, FO Kondor",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T19:02:28.194Z",
+    "status": "scraped",
+    "tags": [
+      "finanțe",
+      "analiză financiară"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol associate pentru absolvenți recenți în consultanță financiară (front office/risk), relevant pentru finanțe și piețe de capital."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "administrarea proiectelor",
+      "bugetare"
+    ],
     "matchPercentage": 65,
-    "reason": "Working student în planificare vânzări cu analiză de date și forecast, nivel de intrare potrivit."
+    "reason": "Administrare de proiecte (PMO) cu urmărirea planurilor, bugetului și standardelor, la nivel de working student."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/media-reconciliation-with-german_bucuresti_5555/",
+    "title": "media reconciliation with german",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:23:45.182Z",
+    "status": "scraped",
+    "tags": [
+      "contabilitate",
+      "raportare"
+    ],
+    "matchPercentage": 62,
+    "reason": "Reconciliere facturi și date de livrare, potrivită parțial pentru contabilitate/controlling, dar rol de nișă media."
   }
 ]
